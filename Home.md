@@ -1,5 +1,7 @@
 Welcome to the Linux-Ros-learningNotebook wiki!
+
 **1.隐藏文件: linux 中 ~/. 是什么意思?**
+
 ~代表你的/home/用户明目录
 假设你的用户名是x，那么~/就是/home/x/
 .是代表此目录本身，但是一般可以不写
